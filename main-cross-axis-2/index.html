@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .wrapper{
+            display:flex;
+            
+            flex-direction:row;
+            justify-content:space-around;
+            /*we have no need to math for positioning like center or space-between or space-around
+            browser will do it for us */
+            /*when direction is row, main axis is horizontal and cross axis is vertical*/
+            /*when to move horizontal we use justify-content and when to move vertical we use align-items*/
+            /*align-items: center;*/
+            /*here we align-items to center but they are not centering*/
+            /*why*/
+            /* boxes are as tall as their father wrapper is tall*/
+            /* because we have no height for wrapper so they are not centering  */
+            /*now apply align-items:stretch;*/
+            /*align-items: stretch;*/
+            /* it will have no effect seeing, why because we have given height to box just remove it and see*/
+            
+        }
+        .wrapper{
+            height: 100vh;
+        }
+        .box{
+            width: 500px;
+            height: 100px;
+            background-color:blue;
+            
+            display:inline-block;
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+    </div>
+</body>
+</html>

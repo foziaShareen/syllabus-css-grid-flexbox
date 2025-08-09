@@ -1,0 +1,62 @@
+we have code here 
+
+       <div class="box">1</div>
+    <div class="box">2</div>
+    <div class="box">3</>
+    style
+     .box{
+        width: 500px;
+        height: 100px;
+        background-color:blue;
+        
+        display:inline-block;
+      } 
+      .box:nth-child(3){
+        
+        margin-left:30px;
+      } 
+       .box:nth-child(2){
+        
+        margin-left:40px;
+      } 
+
+      here our boxes are sibling elements and we are using nth-child pseudo class to select them and apply margin-left to them.
+      📝Rule 1 , for flexbox is we have one parent wether body or any other div and we have child elements inside it.we have to make 
+      parent display flex
+
+      below is our lec 1, code here we have just display flex on the body and now elements are responsive for all screen sizes.
+      <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display:flex;
+        }
+      .box{
+        width: 500px;
+        height: 100px;
+        background-color:blue;
+        
+        display:inline-block;
+      } 
+      .box:nth-child(3){
+        
+        margin-left:30px;
+      } 
+       .box:nth-child(2){
+        
+        margin-left:40px;
+      } 
+    </style>
+</head>
+<body>
+    <div class="box">1</div>
+    <div class="box">2</div>
+    <div class="box">3</div>
+    <img src="./pic1.png" alt="">
+</body>
+</html>
+so make econclusion, one father container, having display flex and boom....💥💥💥💥💥

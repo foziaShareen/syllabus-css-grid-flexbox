@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* flex shrink is applied on the child, sometimes we have to adjust among the children
+        which child show be grow  more than others , by default flex-shrink is 1, but suppose we 
+        give flex-shrink:2 then it will  more shrink 2 times than others,note flex does not respect 
+        the width to keep them inline , so width is reduced as per different screen sizes
+        , so by flex shrink we can control the width as per requirement,flex shrink works on smaller screen
+        */
+        .father{
+           width: 100%;
+           
+           background-color: #f0f0f0;
+           display: flex; 
+            
+           
+        }
+        
+        .child{
+            width: 200px;
+            height: 200px;
+            background-color:blue;
+            margin-right: 20px;  
+            
+            
+        }
+        .child:nth-child(2){
+            flex-shrink:2;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="father">
+        <div class="child">1</div>
+        <div class="child">2</div>
+        <div class="child">3</div>
+        <div class="child">4</div>
+        
+    </div>
+</body>
+</html>

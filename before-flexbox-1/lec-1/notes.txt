@@ -1,0 +1,43 @@
+ .box{
+        width: 100px;
+        height: 100px;
+        background-color:blue;
+        margin-bottom:10px;
+        display:inline;
+      }  
+      here we keep box inline, inline element have no height and width, we have to make it block or inline-block
+      🤔📝inline-block vs block????
+      🙋🏼‍♀️inline block will get height and width, like and block element but also will be displayed inline like inline element
+      below is example code for inline-block ,but in output you will notice weired behaviour of inline-block, we have give no gap
+      or margin-bottom still there is a gap, which is weired,simply block are box, inline are side by side or in line, inline-block
+      are box but also side by side ,and we can give width and height like an block element.
+      .box{
+        width: 100px;
+        height: 100px;
+        background-color:blue;
+        
+        display:inline-block;
+      }  
+
+      🔕now come to the main problem why we need flexbox, what problem we were facing here before introducing flexbox?
+        .box{
+        width: 500px;
+        height: 100px;
+        background-color:blue;
+        
+        display:inline-block;
+      } 
+      .box:nth-child(3){
+        
+        margin-left:30px;
+      } 
+       .box:nth-child(2){
+        
+        margin-left:40px;
+      } 
+      below pic  is the result
+
+    <img src="./pic1.png" alt="">
+    📃it means we we have tried to give margin , if width cannot be fit on line, it will overlap, how we can 
+    adjust it on different screen sizes,how we calculate on which screen size, on portrait lay or on horizontal lay
+    how it will be lokk like, we have to do lot of calculation and testing, big headache

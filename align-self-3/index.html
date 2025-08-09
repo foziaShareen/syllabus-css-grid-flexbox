@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .father{
+            display:flex;
+            
+            flex-direction:row;
+            justify-content:space-around;
+                        height: 100vh;
+
+           
+            
+        }
+        
+        .child{
+            width: 200px;
+            height: 100px;
+            background-color:blue;
+            
+    
+        }
+        /*normally father positioned the child , but if we have to position only child 
+        we can use align:self*/
+        .child:nth-child(2){
+            align-self:flex-end;
+        }
+    </style>
+</head>
+<body>
+    <div class="father">
+        <div class="child">1</div>
+        <div class="child">2</div>
+        <div class="child">3</div>
+    </div>
+</body>
+</html>

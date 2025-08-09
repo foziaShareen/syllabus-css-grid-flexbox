@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* flex grow works on larger  screen, by default it is 0,you can give 1 2 etc
+        */
+        .father{
+           width: 100%;
+           
+           background-color: #f0f0f0;
+           display: flex; 
+            
+           
+        }
+        
+        .child{
+            width: 200px;
+            height: 200px;
+            background-color:blue;
+            margin-right: 20px;  
+            
+            
+        }
+        .child:nth-child(2){
+            flex-grow:2;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="father">
+        <div class="child">1</div>
+        <div class="child">2</div>
+        <div class="child">3</div>
+        <div class="child">4</div>
+        
+    </div>
+</body>
+</html>
